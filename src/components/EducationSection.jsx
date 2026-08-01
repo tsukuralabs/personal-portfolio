@@ -1,18 +1,17 @@
-import React from 'react';
-import { FaUserGraduate } from 'react-icons/fa';
-import './Education.css';
-
+import React from "react";
+import { FaUserGraduate } from "react-icons/fa";
+import "./Education.css";
 
 const educationData = [
   {
-    duration: '2023 - Present',
-    title: 'BACHELOR DEGREE',
-    institution: 'Allahabad State University',
+    duration: "2023 - Present",
+    title: "Bachelor in Computer Application",
+    institution: "Prayagraj State University",
   },
   {
-    duration: '2019 - 2021',
-    title: 'HIGHER SECONDARY SCHOOL',
-    institution: 'Vishnu Bhagwan Public School',
+    duration: "2019 - 2021",
+    title: "HIGHER SECONDARY SCHOOL",
+    institution: "Vishnu Bhagwan Public School",
   },
   // {
   //   duration: '2008 - 2018',
@@ -23,29 +22,30 @@ const educationData = [
 
 export default function EducationSection() {
   return (
-    <section className="min-h-screen bg-[#0f172a] text-white px-6 py-16">
-      
+    <section className="bg-[#0B0F19] px-4 py-20 text-white">
       {/* Title Section */}
-      <div className="text-center mb-12 relative w-full">
-        <div className="h-px w-full bg-gradient-to-r from-transparent via-purple-500 to-transparent absolute top-1/2 left-0 transform -translate-y-1/2"></div>
-        <h2 className="relative z-10 inline-block bg-[#1e293b] px-6 py-2 text-xl font-semibold text-purple-300 shadow-md rounded-md">
+      <div className="mx-auto mb-14 flex max-w-4xl items-center gap-4">
+        <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#E8B04B]">
           Education
-        </h2>
+        </span>
+        <div className="h-px flex-1 bg-[#20283c]" />
       </div>
 
-      <div className="max-w-4xl mx-auto space-y-8">
+      <div className="mx-auto max-w-4xl space-y-4">
         {educationData.map((edu, idx) => (
           <div
             key={idx}
-            className="education-card p-6 rounded-2xl shadow-lg flex items-center gap-6 hover:scale-[1.02] transition-transform bg-[#1e293b]"
+            className="education-card flex items-center gap-6 rounded-2xl border border-[#20283c] bg-[#111827] p-6 transition-colors duration-300 hover:border-[#3a4560]"
           >
-            <div className="text-sky-400 text-3xl">
+            <div className="flex-none text-3xl text-[#E8B04B]">
               <FaUserGraduate />
             </div>
             <div>
-              <p className="text-teal-400 font-semibold mb-1">{edu.duration}</p>
-              <h3 className="text-xl font-bold text-white">{edu.title}</h3>
-              <p className="text-gray-400">{edu.institution}</p>
+              <p className="mb-1 font-semibold text-[#E8B04B]">
+                {edu.duration}
+              </p>
+              <h3 className="text-xl font-bold text-[#F3F5F9]">{edu.title}</h3>
+              <p className="text-[#8B93A7]">{edu.institution}</p>
             </div>
           </div>
         ))}

@@ -1,60 +1,27 @@
-// // components/SocialLinks.jsx
-// import React from 'react';
-// import { FaGithub, FaLinkedin } from 'react-icons/fa';
-
-// const socialLinks = [
-//   {
-//     href: 'https://github.com/techelusive',
-//     icon: FaGithub,
-//     label: 'GitHub Profile',
-//   },
-//   {
-//     href: 'https://www.linkedin.com/in/rohitsingh1912/',
-//     icon: FaLinkedin,
-//     label: 'LinkedIn Profile',
-//   },
-// ];
-
-// const SocialLinks = () => (
-//   <div className="flex gap-4 mt-8 text-pink-400 text-2xl">
-//     {socialLinks.map(({ href, icon: Icon, label }) => (
-//       <a
-//         key={href}
-//         href={href}
-//         target="_blank"
-//         rel="noopener noreferrer"
-//         aria-label={label}
-//         className="hover:text-pink-300 transition-colors"
-//       >
-//         <Icon />
-//       </a>
-//     ))}
-//   </div>
-// );
-
-// export default SocialLinks;
-
-
-
-
-// components/SocialLinks.jsx
-import React from 'react';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
+import React from "react";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { SiLeetcode } from "react-icons/si";
 
 const socialLinks = [
   {
-    href: 'https://github.com/techelusive',
-    icon: <FaGithub className="text-blue-800 text-4xl" />,
-    label: 'GitHub Profile',
+    href: "https://github.com/techelusive",
+    icon: <FaGithub className="text-gray-300 text-4xl" />,
+    label: "GitHub Profile",
   },
   {
-    href: 'https://www.linkedin.com/in/rohitsingh1912/',
-    icon: <FaLinkedin className="text-blue-600 text-4xl" />,
-    label: 'LinkedIn Profile',
+    href: "https://www.linkedin.com/in/rohitsingh1912/",
+    icon: <FaLinkedin className="text-blue-500 text-4xl" />,
+    label: "LinkedIn Profile",
+  },
+  {
+    href: "https://leetcode.com/u/iknowrohit19/",
+    icon: <SiLeetcode className="text-yellow-400 text-4xl" />,
+    label: "LeetCode Profile",
   },
 ];
+
 const SocialLinks = () => (
-  <div className="flex gap-4 mt-8 text-pink-400 text-2xl">
+  <div className="flex gap-4 mt-8 text-2xl">
     {socialLinks.map(({ href, icon, label }) => (
       <a
         key={href}
@@ -62,7 +29,8 @@ const SocialLinks = () => (
         target="_blank"
         rel="noopener noreferrer"
         aria-label={label}
-        className="hover:text-pink-300 transition-colors"
+        title={label}
+        className="transition-transform duration-200 hover:scale-110"
       >
         {icon}
       </a>
