@@ -2,7 +2,7 @@ import React from "react";
 import Header from "./Header";
 import { HiOutlineDownload, HiOutlineUser } from "react-icons/hi";
 import SocialLinks from "./SocialLinks";
-import profileImg from "./assets/profileImg.png";
+import profileImg from "../assets/images/profileImg.png";
 
 export default function PortfolioPage() {
   return (
