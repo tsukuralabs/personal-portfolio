@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my work as a React Native / Full-Stack Developer.
 
-🔗 **Live:** [personal-portfolio-dev-rohits-projects.vercel.app](https://personal-portfolio-dev-rohits-projects.vercel.app/)
+🔗 **Live:** [personal-portfolio-eta-ten-13.vercel.app](https://personal-portfolio-eta-ten-13.vercel.app/)
 
 ## About
 
