@@ -1,12 +1,58 @@
-# React + Vite
+# Rohit Singh — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website showcasing my work as a React Native / Full-Stack Developer.
 
-Currently, two official plugins are available:
+🔗 **Live:** [personal-portfolio-eta-ten-13.vercel.app](https://personal-portfolio-eta-ten-13.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## About
 
-## Expanding the ESLint configuration
+Built to showcase my experience building production mobile and web applications — including real-world projects like **RideMate** (a full-stack ride-sharing platform) and **BuildersHub Tech** (a construction business platform with CRM and sales modules).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **Frontend:** React, Vite, Tailwind CSS
+- **Icons:** react-icons
+- **Deployment:** Vercel
+
+## Features
+
+- Responsive design across desktop and mobile
+- Project showcase with detailed case studies
+- Direct contact via email
+- Social links integration
+
+## Getting Started
+
+### Prerequisites
+- Node.js (v18+ recommended)
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/techelusive/personal-portfolio.git
+cd personal-portfolio
+npm install
+```
+
+### Development
+
+```bash
+npm run dev
+```
+Runs the app locally with hot module reloading at `http://localhost:5173`.
+
+### Build
+
+```bash
+npm run build
+```
+Builds the app for production to the `dist` folder.
+
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+## Project Structure
