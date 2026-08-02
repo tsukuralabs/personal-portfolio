@@ -4,9 +4,10 @@ import "./Education.css";
 
 const educationData = [
   {
-    duration: "2023 - Present",
+    duration: "2023 - 2026",
     title: "Bachelor in Computer Application",
     institution: "Prayagraj State University",
+    cgpa: "7.4 / 10",
   },
   {
     duration: "2019 - 2021",
@@ -46,6 +47,11 @@ export default function EducationSection() {
               </p>
               <h3 className="text-xl font-bold text-[#F3F5F9]">{edu.title}</h3>
               <p className="text-[#8B93A7]">{edu.institution}</p>
+              {edu.cgpa && (
+                <p className="mt-1 text-sm text-[#8B93A7]">
+                  CGPA: <span className="text-[#F3F5F9]">{edu.cgpa}</span>
+                </p>
+              )}
             </div>
           </div>
         ))}
