@@ -4,7 +4,7 @@ import { SiLeetcode } from "react-icons/si";
 
 const socialLinks = [
   {
-    href: "https://github.com/techelusive",
+    href: "https://github.com/tsukuralabs",
     icon: <FaGithub className="text-gray-300 text-4xl" />,
     label: "GitHub Profile",
   },
