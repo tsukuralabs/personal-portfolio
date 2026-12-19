@@ -1,5 +1,5 @@
 import { NAV_ITEMS } from '../data/portfolioData'
-import { BrandLogo, GithubIcon, LinkedinIcon, XIcon } from './Icons'
+import { BrandLogo, GithubIcon, LinkedinIcon } from './Icons'
 
 interface SidebarProps {
   activeSection: string
@@ -7,9 +7,12 @@ interface SidebarProps {
 }
 
 const SIDEBAR_SOCIALS = [
-  { name: 'GitHub', href: 'https://github.com', icon: GithubIcon },
-  { name: 'LinkedIn', href: 'https://linkedin.com', icon: LinkedinIcon },
-  { name: 'X', href: 'https://x.com', icon: XIcon },
+  { name: 'GitHub', href: 'https://github.com/tsukuralabs', icon: GithubIcon },
+  {
+    name: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/rohitsingh1912/',
+    icon: LinkedinIcon,
+  },
 ]
 
 export function Sidebar({ activeSection, onNavigate }: SidebarProps) {

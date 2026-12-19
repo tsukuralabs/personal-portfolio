@@ -1,16 +1,12 @@
-import {
-  ArrowUpRightIcon,
-  GithubIcon,
-  LinkedinIcon,
-  XIcon,
-  YoutubeIcon,
-} from './Icons'
+import { ArrowUpRightIcon, GithubIcon, LinkedinIcon } from './Icons'
 
 const SOCIAL_LINKS = [
-  { name: 'GitHub', href: 'https://github.com', icon: GithubIcon },
-  { name: 'LinkedIn', href: 'https://linkedin.com', icon: LinkedinIcon },
-  { name: 'YouTube', href: 'https://youtube.com', icon: YoutubeIcon },
-  { name: 'X', href: 'https://x.com', icon: XIcon },
+  { name: 'GitHub', href: 'https://github.com/tsukuralabs', icon: GithubIcon },
+  {
+    name: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/rohitsingh1912/',
+    icon: LinkedinIcon,
+  },
 ]
 
 export function ContactSection() {
