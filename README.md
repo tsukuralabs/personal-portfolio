@@ -1,58 +1,75 @@
-# Rohit Singh — Portfolio
+# React + TypeScript + Vite
 
-Personal portfolio website showcasing my work as a React Native / Full-Stack Developer.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-🔗 **Live:** [personal-portfolio-eta-ten-13.vercel.app](https://personal-portfolio-eta-ten-13.vercel.app/)
+Currently, two official plugins are available:
 
-## About
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-Built to showcase my experience building production mobile and web applications — including real-world projects like **RideMate** (a full-stack ride-sharing platform) and **BuildersHub Tech** (a construction business platform with CRM and sales modules).
+## React Compiler
 
-## Tech Stack
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-- **Frontend:** React, Vite, Tailwind CSS
-- **Icons:** react-icons
-- **Deployment:** Vercel
+## Expanding the ESLint configuration
 
-## Features
+If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
-- Responsive design across desktop and mobile
-- Project showcase with detailed case studies
-- Direct contact via email
-- Social links integration
+```js
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
 
-## Getting Started
+      // Remove tseslint.configs.recommended and replace with this
+      tseslint.configs.recommendedTypeChecked,
+      // Alternatively, use this for stricter rules
+      tseslint.configs.strictTypeChecked,
+      // Optionally, add this for stylistic rules
+      tseslint.configs.stylisticTypeChecked,
 
-### Prerequisites
-- Node.js (v18+ recommended)
-- npm
+      // Other configs...
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
 
-### Installation
-
-```bash
-git clone https://github.com/techelusive/personal-portfolio.git
-cd personal-portfolio
-npm install
 ```
 
-### Development
+You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
 
-```bash
-npm run dev
+```js
+// eslint.config.js
+import reactX from 'eslint-plugin-react-x'
+import reactDom from 'eslint-plugin-react-dom'
+
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
+      // Enable lint rules for React
+      reactX.configs['recommended-typescript'],
+      // Enable lint rules for React DOM
+      reactDom.configs.recommended,
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
+
 ```
-Runs the app locally with hot module reloading at `http://localhost:5173`.
-
-### Build
-
-```bash
-npm run build
-```
-Builds the app for production to the `dist` folder.
-
-### Preview Production Build
-
-```bash
-npm run preview
-```
-
-## Project Structure
