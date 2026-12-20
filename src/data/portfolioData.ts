@@ -1,3 +1,8 @@
+export interface ProjectLink {
+  label: string
+  href: string
+}
+
 export interface ProjectItem {
   id: string
   title: string
@@ -8,6 +13,8 @@ export interface ProjectItem {
   tags: string[]
   image: string
   link: string
+  linkLabel?: string
+  secondaryLink?: ProjectLink
 }
 
 export interface JournalArticle {
@@ -46,36 +53,79 @@ export const PROJECTS: ProjectItem[] = [
     link: 'https://github.com',
   },
   {
-    id: 'expense-tracker',
-    title: 'Expense Tracker',
-    tagline: 'Track, analyze and manage your daily expenses.',
-    headline: 'Smart personal finance tracking and visual spending insights.',
+    id: 'ai-chat-app',
+    title: 'AI Chat App',
+    tagline: 'Real-time messaging with group chats and Gemini AI.',
+    headline:
+      'Full-stack real-time messaging powered by Socket.io and Gemini AI.',
     description:
-      'Built for effortless daily expense logging, category analytics, and clear monthly budgeting.',
+      'Supports direct and group conversations, S3 media uploads, JWT authentication, and scheduled chat archiving.',
     highlights: [
-      'Real-time spending breakdown & category charts',
-      'Automated recurring bill & budget alerts',
-      'Clean SQL-backed reporting & CSV export',
+      'Real-time messaging & group chats via Socket.io',
+      'Built-in Gemini AI assistant & S3 media uploads',
+      'JWT authentication & automated chat archiving jobs',
     ],
-    tags: ['React', 'Node.js', 'MySQL'],
-    image: '/images/project-expense-tracker.jpg',
-    link: 'https://github.com',
+    tags: ['React', 'TypeScript', 'Socket.io', 'Node.js'],
+    image: '/images/project-ai-chat-app.jpg',
+    link: 'https://github.com/tsukuralabs/ai-chat-app',
+    linkLabel: 'View on GitHub',
   },
   {
-    id: 'techelusive-studio',
-    title: 'Techelusive Studio',
-    tagline: 'Ideas. Products. Impact.',
-    headline: 'Product engineering studio crafting modern web experiences.',
+    id: 'expense-tracker',
+    title: 'Expense Tracker',
+    tagline: 'Track expenses with AI insights, PDF parsing and payments.',
+    headline:
+      'Full-stack personal expense tracking with Gemini AI and PDF parsing.',
     description:
-      'Designing and shipping fast, refined digital products from concept through production launch.',
+      'Built with React, Express, Sequelize, and MySQL featuring statement parsing, Cashfree payments, and spending leaderboards.',
     highlights: [
-      'End-to-end design systems & frontend craft',
-      'Performance-first Next.js & TypeScript architecture',
-      'Rapid prototyping to scalable production apps',
+      'Gemini AI assistant & PDF statement parsing',
+      'Cashfree payment integration & user leaderboard',
+      'Express, Sequelize & MySQL backend with JWT auth',
     ],
-    tags: ['Next.js', 'Tailwind', 'TS'],
-    image: '/images/project-techelusive-studio.jpg',
-    link: 'https://github.com',
+    tags: ['React', 'Node.js', 'MySQL', 'Gemini AI'],
+    image: '/images/project-expense-tracker.jpg',
+    link: 'https://github.com/tsukuralabs/Expense-Tracking-App',
+    linkLabel: 'View on GitHub',
+  },
+  {
+    id: 'buildershub-tech',
+    title: 'BuildersHub Tech',
+    tagline: 'All-in-one construction CRM, projects & sales platform.',
+    headline:
+      'Construction management software for contractors across web and iOS.',
+    description:
+      'Unifies lead tracking, project execution, estimates, invoicing, scheduling, client portals, and AI tools.',
+    highlights: [
+      'CRM, sales pipeline & client portal workflows',
+      'Project tracking, scheduling & team communication',
+      'Estimates, invoicing, payments & AI assistance',
+    ],
+    tags: ['Web', 'iOS', 'SaaS'],
+    image: '/images/project-buildershub.jpg',
+    link: 'https://www.buildershubtech.com/',
+    linkLabel: 'Visit Website',
+    secondaryLink: {
+      label: 'App Store',
+      href: 'https://apps.apple.com/ua/app/buildershub-tech/id6761206850',
+    },
+  },
+  {
+    id: 'portacourts',
+    title: 'PortaCourts',
+    tagline: 'Roll-out portable pickleball courts for home & events.',
+    headline: 'E-commerce and rental storefront for portable pickleball courts.',
+    description:
+      'Showcases regulation roll-out court systems, custom event rentals, paddles, and accessories.',
+    highlights: [
+      'Regulation roll-out court catalog & sizing options',
+      'Short- & long-term custom event rental flows',
+      'Paddles, apparel & accessory storefront',
+    ],
+    tags: ['Web', 'E-commerce'],
+    image: '/images/project-portacourts.jpg',
+    link: 'https://www.portacourts.com/',
+    linkLabel: 'Visit Website',
   },
 ]
 
@@ -92,20 +142,6 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     content: [
       'Every piece of software is a reflection of human judgment under uncertainty. Long before we write our first function, our brains are running silent simulations—weighing trade-offs, predicting failure modes, and pruning branches.',
       'Understanding dual-process thinking helps engineers recognize when fast intuition speeds up architecture and when slow analytical verification prevents subtle distributed-system bugs.',
-    ],
-  },
-  {
-    id: 'what-i-learned-in-japan',
-    title: 'What I Learned in Japan',
-    subtitle: 'A journey of culture and code...',
-    date: 'Nov 15, 2025',
-    image: '/images/blog-japan.jpg',
-    readTime: '4 min read',
-    excerpt:
-      'Notes on quiet precision, intentional craftsmanship, and why negative space matters as much in interfaces as in architecture.',
-    content: [
-      'Walking through misty temple courtyards at dawn teaches you something immediate about restraint. Nothing is ornamental without purpose; every timber joint and stone step earns its place.',
-      'Bringing that mindset back to product engineering changed how I design systems—fewer moving parts, calmer surfaces, and deeper care for the details people feel before they notice.',
     ],
   },
   {

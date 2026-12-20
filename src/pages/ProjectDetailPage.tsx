@@ -86,15 +86,29 @@ export function ProjectDetailPage() {
               ))}
             </div>
 
-            <a
-              href={project.link}
-              target="_blank"
-              rel="noreferrer"
-              className="group inline-flex items-center gap-2 rounded-full border border-[#7bc9a4]/45 bg-[#0e1411]/60 px-5 py-2.5 text-xs font-medium text-white transition-all duration-300 hover:border-[#7bc9a4] hover:bg-[#7bc9a4]/15"
-            >
-              <span>View Project</span>
-              <ArrowRightIcon className="h-3.5 w-3.5 text-[#7bc9a4] transition-transform duration-200 group-hover:translate-x-0.5" />
-            </a>
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noreferrer"
+                className="group inline-flex items-center gap-2 rounded-full border border-[#7bc9a4]/45 bg-[#0e1411]/60 px-5 py-2.5 text-xs font-medium text-white transition-all duration-300 hover:border-[#7bc9a4] hover:bg-[#7bc9a4]/15"
+              >
+                <span>{project.linkLabel ?? 'View Project'}</span>
+                <ArrowRightIcon className="h-3.5 w-3.5 text-[#7bc9a4] transition-transform duration-200 group-hover:translate-x-0.5" />
+              </a>
+
+              {project.secondaryLink && (
+                <a
+                  href={project.secondaryLink.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-5 py-2.5 text-xs font-medium text-neutral-200 transition-all duration-300 hover:border-[#7bc9a4]/50 hover:text-white"
+                >
+                  <span>{project.secondaryLink.label}</span>
+                  <ArrowRightIcon className="h-3.5 w-3.5 text-neutral-400 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-[#7bc9a4]" />
+                </a>
+              )}
+            </div>
           </div>
 
           <div className="lg:col-span-7">
