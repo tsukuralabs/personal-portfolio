@@ -6,9 +6,9 @@ export function ProjectsSection() {
   return (
     <section
       id="projects"
-      className="relative overflow-hidden border-t border-white/[0.06] bg-[#080808] px-7 py-24 sm:px-14 lg:px-20 lg:py-28"
+      className="relative overflow-hidden border-t border-white/[0.06] bg-[#080808] px-7 py-20 sm:px-14 lg:px-20 lg:py-24"
     >
-      <div className="mb-8 flex items-center justify-between">
+      <div className="mb-7 flex items-center justify-between">
         <h2 className="text-lg font-medium tracking-tight text-neutral-100 sm:text-xl">
           Selected Projects
         </h2>
@@ -22,7 +22,7 @@ export function ProjectsSection() {
         </Link>
       </div>
 
-      <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {PROJECTS.map((project) => (
           <Link
             key={project.id}
@@ -38,21 +38,21 @@ export function ProjectsSection() {
               />
             </div>
 
-            <div className="flex flex-1 flex-col justify-between p-5">
+            <div className="flex flex-1 flex-col justify-between p-4">
               <div>
-                <h3 className="mb-1.5 text-base font-medium text-neutral-100 group-hover:text-white">
+                <h3 className="mb-1 text-sm font-medium text-neutral-100 group-hover:text-white">
                   {project.title}
                 </h3>
-                <p className="mb-4 text-xs leading-relaxed text-neutral-400">
+                <p className="mb-3 text-[11px] leading-snug text-neutral-400">
                   {project.tagline}
                 </p>
               </div>
 
-              <div className="flex flex-wrap gap-1.5">
+              <div className="flex flex-wrap gap-1">
                 {project.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded border border-white/[0.08] bg-white/[0.03] px-2.5 py-0.5 text-[10px] text-neutral-400"
+                    className="rounded border border-white/[0.08] bg-white/[0.03] px-2 py-0.5 text-[10px] text-neutral-400"
                   >
                     {tag}
                   </span>

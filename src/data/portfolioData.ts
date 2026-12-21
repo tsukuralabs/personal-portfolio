@@ -32,62 +32,11 @@ export const NAV_ITEMS = [
   { id: 'home', label: 'Home' },
   { id: 'about', label: 'About' },
   { id: 'projects', label: 'Projects' },
-  { id: 'blog', label: 'Blog' },
+  // { id: 'blog', label: 'Blog' },
   { id: 'contact', label: 'Contact' },
 ] as const
 
 export const PROJECTS: ProjectItem[] = [
-  {
-    id: 'ridemates',
-    title: 'RideMates',
-    tagline: 'A community app for travelers, riders and explorers.',
-    headline: 'A community app for travelers, riders and explorers.',
-    description: 'Discover people, plan journeys and explore together.',
-    highlights: [
-      'Discover people & plan rides together',
-      'Explore groups and events',
-      'Connect. Travel. Share.',
-    ],
-    tags: ['React Native', 'TypeScript'],
-    image: '/images/project-ridemates.jpg',
-    link: 'https://github.com',
-  },
-  {
-    id: 'ai-chat-app',
-    title: 'AI Chat App',
-    tagline: 'Real-time messaging with group chats and Gemini AI.',
-    headline:
-      'Full-stack real-time messaging powered by Socket.io and Gemini AI.',
-    description:
-      'Supports direct and group conversations, S3 media uploads, JWT authentication, and scheduled chat archiving.',
-    highlights: [
-      'Real-time messaging & group chats via Socket.io',
-      'Built-in Gemini AI assistant & S3 media uploads',
-      'JWT authentication & automated chat archiving jobs',
-    ],
-    tags: ['React', 'TypeScript', 'Socket.io', 'Node.js'],
-    image: '/images/project-ai-chat-app.jpg',
-    link: 'https://github.com/tsukuralabs/ai-chat-app',
-    linkLabel: 'View on GitHub',
-  },
-  {
-    id: 'expense-tracker',
-    title: 'Expense Tracker',
-    tagline: 'Track expenses with AI insights, PDF parsing and payments.',
-    headline:
-      'Full-stack personal expense tracking with Gemini AI and PDF parsing.',
-    description:
-      'Built with React, Express, Sequelize, and MySQL featuring statement parsing, Cashfree payments, and spending leaderboards.',
-    highlights: [
-      'Gemini AI assistant & PDF statement parsing',
-      'Cashfree payment integration & user leaderboard',
-      'Express, Sequelize & MySQL backend with JWT auth',
-    ],
-    tags: ['React', 'Node.js', 'MySQL', 'Gemini AI'],
-    image: '/images/project-expense-tracker.jpg',
-    link: 'https://github.com/tsukuralabs/Expense-Tracking-App',
-    linkLabel: 'View on GitHub',
-  },
   {
     id: 'buildershub-tech',
     title: 'BuildersHub Tech',
@@ -126,6 +75,42 @@ export const PROJECTS: ProjectItem[] = [
     image: '/images/project-portacourts.jpg',
     link: 'https://www.portacourts.com/',
     linkLabel: 'Visit Website',
+  },
+  {
+    id: 'ai-chat-app',
+    title: 'AI Chat App',
+    tagline: 'Real-time messaging with group chats and Gemini AI.',
+    headline:
+      'Full-stack real-time messaging powered by Socket.io and Gemini AI.',
+    description:
+      'Supports direct and group conversations, S3 media uploads, JWT authentication, and scheduled chat archiving.',
+    highlights: [
+      'Real-time messaging & group chats via Socket.io',
+      'Built-in Gemini AI assistant & S3 media uploads',
+      'JWT authentication & automated chat archiving jobs',
+    ],
+    tags: ['React', 'TypeScript', 'Socket.io', 'Node.js'],
+    image: '/images/project-ai-chat-app.jpg',
+    link: 'https://github.com/tsukuralabs/ai-chat-app',
+    linkLabel: 'View on GitHub',
+  },
+  {
+    id: 'expense-tracker',
+    title: 'Expense Tracker',
+    tagline: 'Track expenses with AI insights, PDF parsing and payments.',
+    headline:
+      'Full-stack personal expense tracking with Gemini AI and PDF parsing.',
+    description:
+      'Built with React, Express, Sequelize, and MySQL featuring statement parsing, Cashfree payments, and spending leaderboards.',
+    highlights: [
+      'Gemini AI assistant & PDF statement parsing',
+      'Cashfree payment integration & user leaderboard',
+      'Express, Sequelize & MySQL backend with JWT auth',
+    ],
+    tags: ['React', 'Node.js', 'MySQL', 'Gemini AI'],
+    image: '/images/project-expense-tracker.jpg',
+    link: 'https://github.com/tsukuralabs/Expense-Tracking-App',
+    linkLabel: 'View on GitHub',
   },
 ]
 

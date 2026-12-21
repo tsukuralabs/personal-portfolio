@@ -3,13 +3,12 @@ import { Route, Routes, useLocation, useNavigate } from 'react-router-dom'
 import { AboutSection } from './components/AboutSection'
 import { ContactSection } from './components/ContactSection'
 import { CustomCursor } from './components/CustomCursor'
-import { FeaturedSection } from './components/FeaturedSection'
 import { HeroSection } from './components/HeroSection'
-import { JournalSection } from './components/JournalSection'
+// import { JournalSection } from './components/JournalSection'
 import { ProjectsSection } from './components/ProjectsSection'
 import { Sidebar } from './components/Sidebar'
 import { NAV_ITEMS } from './data/portfolioData'
-import { BlogDetailPage } from './pages/BlogDetailPage'
+// import { BlogDetailPage } from './pages/BlogDetailPage'
 import { ProjectDetailPage } from './pages/ProjectDetailPage'
 
 function HomePage({
@@ -36,8 +35,7 @@ function HomePage({
       />
       <AboutSection />
       <ProjectsSection />
-      <FeaturedSection />
-      <JournalSection />
+      {/* <JournalSection /> */}
       <ContactSection />
     </>
   )
@@ -49,12 +47,12 @@ function App() {
   const [scrollSection, setScrollSection] = useState<string>('home')
 
   const isProjectRoute = location.pathname.startsWith('/projects/')
-  const isBlogRoute = location.pathname.startsWith('/blog/')
+  // const isBlogRoute = location.pathname.startsWith('/blog/')
   const activeSection = isProjectRoute
     ? 'projects'
-    : isBlogRoute
-      ? 'blog'
-      : scrollSection
+    // : isBlogRoute
+    //   ? 'blog'
+    : scrollSection
 
   const handleNavigate = (sectionId: string) => {
     if (location.pathname !== '/') {
@@ -106,7 +104,7 @@ function App() {
         <Routes>
           <Route path="/" element={<HomePage onNavigate={handleNavigate} />} />
           <Route path="/projects/:projectId" element={<ProjectDetailPage />} />
-          <Route path="/blog/:articleId" element={<BlogDetailPage />} />
+          {/* <Route path="/blog/:articleId" element={<BlogDetailPage />} /> */}
           <Route path="*" element={<HomePage onNavigate={handleNavigate} />} />
         </Routes>
       </main>
